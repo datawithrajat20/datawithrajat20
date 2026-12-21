@@ -58,3 +58,14 @@ I enjoy working with data, exploring patterns, solving business problems, and cr
 - Used SQL queries, aggregations, CTEs and window functions.
 
 🔗 [View Project on GitHub](https://github.com/datawithrajat20/Indian-ecommerce-sql-analysis)
+
+
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/datawithrajat20
+- **LinkedIn:** https://www.linkedin.com/in/rajat-rathore-data-analyst/
+- **Email:** hellorajat20@gmail.com
+
