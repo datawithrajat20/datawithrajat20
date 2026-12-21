@@ -41,3 +41,20 @@ I enjoy working with data, exploring patterns, solving business problems, and cr
 - Advanced SQL
 - Business Intelligence
 - Data Storytelling
+
+
+---
+
+## 📂 Featured Projects
+
+### 1. Indian Ecommerce Sales Analysis – SQL Project
+
+**Tools:** MySQL, SQL, Excel
+
+- Analyzed 1,200 ecommerce order records.
+- Performed data quality checks and data cleaning.
+- Analyzed sales, profit, product categories and marketplace performance.
+- Studied customer retention and customer value segmentation.
+- Used SQL queries, aggregations, CTEs and window functions.
+
+🔗 [View Project on GitHub](https://github.com/datawithrajat20/Indian-ecommerce-sql-analysis)
